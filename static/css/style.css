@@ -188,11 +188,15 @@ footer {
     }
 
     .hero {
-        flex-direction: column;
-        text-align: center;
-        padding-top: 40px;
-        gap: 30px;
-    }
+    flex-direction: column;
+    text-align: center;
+    padding-top: 40px;
+    gap: 30px;
+}
+
+.profile {
+    order: -1;
+}
 
     .hero-text h1 {
         font-size: 36px;
