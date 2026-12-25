@@ -54,9 +54,9 @@ nav ul li a:hover {
 /* Hero section */
 .hero {
     max-width: 1000px;
-    min-height: 75vh;
+    min-height: 55vh;
     margin: auto;
-    padding: 70px 30px;
+    padding: 40px 30px;
     display: flex;
     flex-direction: row-reverse;
     align-items: center;
@@ -121,8 +121,8 @@ nav ul li a:hover {
 /* All content sections */
 section:not(.hero) {
     max-width: 1000px;
-    margin: 35px auto;
-    padding: 45px 30px;
+    margin: 15px auto;
+    padding: 30px 30px;
 }
 
 section h2 {
