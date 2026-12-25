@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mukeeth Shaik | Portfolio</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <h2>Mukeeth<span>.</span></h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#training">Training</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <p>Hello, I'm</p>
+            <h1>Mukeeth Shaik</h1>
+           <h3>
+    <span id="typing"></span>
+</h3>
+
+            <p>
+                Interested in Python Development, Embedded Systems,
+                IoT and VLSI Technologies.
+            </p>
+
+            <a href="#projects" class="btn">Explore My Projects</a>
+            <a href="{{ url_for('static', filename='files/Mukeeth_Shaik_Resume.pdf') }}"
+   class="btn" download>
+    Download Resume
+</a>
+        </div>
+
+        <div class="profile">
+            <img src="{{ url_for('static', filename='images/profile.jpg') }}"
+            alt="Mukeeth Shaik">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a final-year Electronics and Communication Engineering
+            student at Sathyabama Institute of Science and Technology,
+            Chennai. I have a strong foundation in Python, C, MATLAB,
+            Data Structures, Embedded Systems and VLSI Design.
+
+            I am passionate about software development, IoT and
+            semiconductor technologies. I enjoy learning new technologies
+            and building practical engineering projects.
+        </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+        <h2>Education</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>B.E. Electronics and Communication Engineering</h3>
+                <p>Sathyabama Institute of Science and Technology, Chennai</p>
+                <p>2023 – Present</p>
+            </div>
+
+            <div class="card">
+                <h3>Intermediate</h3>
+                <p>Pragati Junior College, Tanuku</p>
+                <p>2021 – 2023</p>
+            </div>
+
+            <div class="card">
+                <h3>CBSE</h3>
+                <p>Sadhana School, Balapalem</p>
+                <p>2020 – 2021</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="cards">
+            <div class="card">Python</div>
+            <div class="card">C Programming</div>
+            <div class="card">MATLAB</div>
+            <div class="card">Data Structures</div>
+            <div class="card">Algorithms</div>
+            <div class="card">Problem Solving</div>
+            <div class="card">Embedded Systems</div>
+            <div class="card">VLSI Design</div>
+            <div class="card">Arduino IDE</div>
+            <div class="card">VS Code</div>
+            <div class="card">Git Basics</div>
+            <div class="card">IoT</div>
+        </div>
+    </section>
+
+    <!-- TRAINING -->
+    <section id="training">
+        <h2>Professional Training</h2>
+
+        <div class="card">
+            <h3>IC Design on Chip Training</h3>
+            <p>Hands-on training in VLSI IC Design.</p>
+            <ul>
+                <li>CMOS Logic Design</li>
+                <li>Schematic Design and Layout</li>
+                <li>Simulation and Verification</li>
+                <li>CMOS Inverter, NAND, NOR and XOR</li>
+                <li>Half Adder and Full Adder using Cadence Virtuoso</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2>Academic Projects</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>IoT-Based Predictive Maintenance of Industrial Motors</h3>
+                <p>
+                    Developed an industrial motor monitoring and fault
+                    detection prototype using ESP32 and sensors.
+                </p>
+                <p><b>Technologies:</b> ESP32, IoT, Sensors</p>
+            </div>
+
+            <div class="card">
+                <h3>Classroom Noise Monitoring and Alert System</h3>
+                <p>
+                    Developed an IoT-based system using ESP8266,
+                    sound sensor, LEDs and buzzer to monitor
+                    classroom noise levels and generate alerts.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Air Quality Monitoring System</h3>
+                <p>
+                    Designed an IoT-based air quality monitoring
+                    system using ESP32 and environmental sensors
+                    to monitor air quality and generate alerts.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Hazard Detection and Smart Response System</h3>
+                <p>
+                    Developed a sensor-based hazard detection
+                    system that generates warning alerts and
+                    automatic responses.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications">
+        <h2>Certifications</h2>
+
+        <div class="cards">
+            <div class="card">Artificial Intelligence Bootcamp – Novitech (2024)</div>
+            <div class="card">C Programming – Udemy (2024)</div>
+            <div class="card">MATLAB Onramp (2024)</div>
+            <div class="card">Linear Algebra (2024)</div>
+            <div class="card">Deep Learning (2024)</div>
+        </div>
+    </section>
+
+    <!-- COURSEWORK -->
+    <section id="coursework">
+        <h2>Relevant Coursework</h2>
+
+        <div class="cards">
+            <div class="card">Data Structures and Algorithms</div>
+            <div class="card">Embedded Systems</div>
+            <div class="card">Digital Electronics</div>
+            <div class="card">VLSI Design</div>
+            <div class="card">Microprocessors and Microcontrollers</div>
+        </div>
+    </section>
+
+    <!-- ACTIVITIES -->
+    <section id="activities">
+        <h2>Activities & Languages</h2>
+        <div class="card">
+            <h3>Hobbies</h3>
+            <p>Reading Books, Cricket and Kabaddi</p>
+
+            <h3>Languages</h3>
+            <p>English, Telugu and Hindi</p>
+        </div>
+    </section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Let's Connect</h2>
+
+    <p>I'm interested in internship opportunities and
+    connecting with people in technology.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Email</h3>
+            <a href="mailto:mukeethsheik@gmail.com">
+                mukeethsheik@gmail.com
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Phone</h3>
+            <a href="tel:+919989023256">
+                +91 9989023256
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>LinkedIn</h3>
+            <a href="https://linkedin.com/in/mukeeth-shaik-651066319"
+               target="_blank" rel="noopener noreferrer">
+                Visit My LinkedIn
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
