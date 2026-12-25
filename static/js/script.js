@@ -12,7 +12,7 @@ document.querySelectorAll(".card, section:not(.hero)").forEach((element) => {
     element.classList.add("hidden");
     observer.observe(element);
 });
-const text = "Electronics & Communication Engineering Student";
+const text = "Electronics & Communication Engineering Student ...";
 let index = 0;
 
 function typeEffect() {
